@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Jans Smartcoach",
+  "short_name": "Smartcoach",
+  "description": "Dein persönlicher Trainingscoach für Rad, Kraft und Regeneration.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#202633",
+  "theme_color": "#171b23",
+  "icons": [
+    {
+      "src": "smartcoach-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "smartcoach-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
